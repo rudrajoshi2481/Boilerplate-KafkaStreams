@@ -1,0 +1,5 @@
+[
+  {"sampleId": "S001", "name": "HeLa-batch1", "download_url": "http://storage/S001.fastq"},
+  {"sampleId": "S002", "name": "HEK293-batch2", "download_url": "http://storage/S002.fastq"},
+  {"sampleId": "S003", "name": "MCF7-batch1", "download_url": "http://storage/S003.fastq"}
+]
